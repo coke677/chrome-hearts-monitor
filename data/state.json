@@ -1,14 +1,5 @@
 {
   "products": {
-    "053702REDXXX316": {
-      "category": "hat",
-      "id": "053702REDXXX316",
-      "image": "https://www.chromehearts.com/dw/image/v2/BFBV_PRD/on/demandware.static/-/Sites-ch-master-catalog/default/dwf7dab027/img_products/hi-res/304053702C4BXXX316_0824-_Red.png?sw=540&sh=675",
-      "name": "RED WATCH CAP",
-      "price": "$245",
-      "sold_out": false,
-      "url": "https://www.chromehearts.com/hat/red-watch-cap/053702REDXXX316.html"
-    },
     "092826AI6XXXXXX": {
       "category": "intimates",
       "id": "092826AI6XXXXXX",
@@ -297,6 +288,15 @@
       "sold_out": false,
       "url": "https://www.chromehearts.com/socks/executive-socks/191716ADLXXX406.html"
     },
+    "196451F3FOSZ02E": {
+      "category": "hat",
+      "id": "196451F3FOSZ02E",
+      "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dwd3402fa7/img_products/hi-res/304200305BI5SZ0273_0497.png?sw=540&sh=675",
+      "name": "TRUCKER HAT",
+      "price": "$375",
+      "sold_out": true,
+      "url": "https://www.chromehearts.com/hat/trucker-hat/196451F3FOSZ02E.html"
+    },
     "196637_196639": {
       "category": "sports-mesh",
       "id": "196637_196639",
@@ -406,5 +406,5 @@
       "url": "https://www.chromehearts.com/scarf/math-plus-scarf/222575AEGXXX059.html"
     }
   },
-  "updated_at": "2026-11-26T03:59:20.060454+00:00"
+  "updated_at": "2026-12-02T23:59:42.303486+00:00"
 }
