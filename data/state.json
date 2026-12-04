@@ -87,7 +87,7 @@
       "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dwdb72e61d/img_products/hi-res/162045CRYXXX274_1.png?sw=800&sh=1000",
       "name": "+33+ Scented Candle 220g",
       "price": "$500",
-      "sold_out": true,
+      "sold_out": false,
       "url": "https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html"
     },
     "164943XXXXXX140": {
@@ -406,5 +406,5 @@
       "url": "https://www.chromehearts.com/scarf/math-plus-scarf/222575AEGXXX059.html"
     }
   },
-  "updated_at": "2026-12-04T00:54:56.663603+00:00"
+  "updated_at": "2026-12-04T13:30:20.685126+00:00"
 }
